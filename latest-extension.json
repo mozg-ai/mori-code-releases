@@ -1,7 +1,7 @@
 {
-  "version": "0.2.22",
-  "tag": "v0.2.25",
-  "url": "https://github.com/mozg-ai/mori-code-releases/releases/download/v0.2.25/mori-code-0.2.22.vsix",
-  "sha256": "031c0b93b2dc511179e4821f88c9bc9baf518205ca260af2729822944761bd13",
-  "size": 13394939
+  "version": "0.2.23",
+  "tag": "v0.2.26",
+  "url": "https://github.com/mozg-ai/mori-code-releases/releases/download/v0.2.26/mori-code-0.2.23.vsix",
+  "sha256": "5213bea5ad13361e850d6b9f28d063afe84f8c62c26c11425318a14a645e6cb8",
+  "size": 13463470
 }
